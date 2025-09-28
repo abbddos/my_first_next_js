@@ -1,0 +1,59 @@
+.ProductItem {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  background: linear-gradient(90deg, #1e3c72, #2a5298, #6a11cb);
+    color: white;
+    transform: translateY(-5px);
+    
+  border: 1px solid #00ffff;
+  margin-top: 50px;
+  transition: 0.3s;
+}
+
+.ProductItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 0 15px #ff00ff,
+    0 0 30px #00ffff,
+    0 0 45px #ff00ff;
+}
+
+.ProductInfo h3 {
+  margin: 0 0 0.5rem 0;
+  color: white;
+}
+
+.ProductInfo p {
+  margin: 0;
+  color: white;
+  font-weight: bold;
+}
+
+.deleteBtn {
+  background: #ff4444;
+  color: white;
+  border: none;
+  padding: 12px; /* Taller button */
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%; /* Full width of container */
+  margin-top: auto; /* Push to bottom */
+}
+
+.deleteBtn:hover {
+  background: #cc0000;
+}
+
+.ProductImage{
+    border-radius: 8px;
+    border: 1px solid #00ffff;
+    width: 100%;
+}

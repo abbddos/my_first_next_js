@@ -4,3 +4,68 @@
   gap: 2rem;
   padding: 2rem;
 }
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  
+  /* Ensure it's above everything */
+  isolation: isolate;
+}
+
+.modalContent {
+  background: linear-gradient(90deg, #1e3c72, #2a5298, #6a11cb);
+  color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 90vw;
+  max-height: 90vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden; /* Prevent any overflow */
+  box-shadow: 
+    0 0 15px #ff00ff,
+    0 0 30px #00ffff,
+    0 0 45px #ff00ff;
+  border: 1px solid #00ffff;
+}
+
+.modalImage {
+  max-width: 100%; /* Constrain to modalContent width */
+  max-height: 60vh; /* Limit height relative to viewport */
+  width: auto;
+  height: auto;
+  object-fit: contain; /* Maintain aspect ratio */
+  display: block;
+}
+
+.modalContent h2 {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: bold;
+  z-index: 1001;
+}
